@@ -1,0 +1,43 @@
+# Dependencies
+/vendor
+/node_modules
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Laravel runtime
+/public/hot
+/public/build
+/public/storage
+/storage/*.key
+/storage/logs/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/storage/framework/testing/*
+/storage/pail
+/bootstrap/cache/*.php
+!storage/**/.gitignore
+database/database.sqlite
+database/*.sqlite-journal
+.phpunit.result.cache
+/auth.json
+
+# Personal / non-source files (leads, demo media, packaged builds, scratch)
+/Claude outputs/
+/_to_delete/
+.vedika-pack.tgz
+*.tgz
+*.mp4
+*.mov
+Vedika_Portfolio_Details.pdf
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
